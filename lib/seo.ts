@@ -6,7 +6,7 @@ import { routing } from "@/i18n/routing";
  * hreflang alternate, sitemap entry, robots.txt reference, and JSON-LD `url`
  * is derived from this instead of being re-typed per file.
  */
-export const SITE_URL = "https://www.peperemarrakech.com";
+export const SITE_URL = "https://peperemarrakech.com";
 export const SITE_NAME = "Pépère Marrakech";
 
 /**
