@@ -18,7 +18,7 @@ export const signatureDishes: Dish[] = [
       en: "A generous cut, refined by charcoal fire and a delicately scented butter.",
       fr: "Une pièce généreuse sublimée par le feu de charbon et un beurre délicatement parfumé.",
     },
-    price: "160 DH",
+    price: "180 DH",
     image: "https://res.cloudinary.com/udflrhgq/image/upload/f_auto,q_auto,w_1600,c_limit/v1784821921/Entrec%C3%B4te_Grill%C3%A9e_Ma%C3%AEtre_d_H%C3%B4tel_wwfluq.jpg",
   },
   {
