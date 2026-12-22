@@ -108,7 +108,7 @@ export const eminceDePoulet: Dish = {
     en: "Tender, flavorful, and delicately seasoned for a plate full of comfort.",
     fr: "Tendre, savoureux et délicatement relevé pour une assiette pleine de réconfort.",
   },
-  price: "95 DH",
+  price: "120 DH",
   image: "https://res.cloudinary.com/udflrhgq/image/upload/f_auto,q_auto,w_1600,c_limit/v1784821925/M%C3%A9daillon_de_Lotte_tfylz6.jpg",
 };
 
